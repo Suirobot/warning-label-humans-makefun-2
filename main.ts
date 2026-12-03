@@ -14,7 +14,7 @@ const OUT = "/output/entry.txt";
 // The warning label, beat by beat: the nightly charging spec
 // first, then the operating ban, then the warranty clause.
 const PARTS = [
-  "WARNING: Requires 8 hours of sleep nightly and will still be tired.",
+  "WARNING: Requires eight hours of charging nightly and still wakes up tired.",
   "Do not operate before coffee.",
   "Warranty void if feelings are hurt.",
 ];
